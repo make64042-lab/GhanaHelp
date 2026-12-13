@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b4e">
+  <meta name="description" content="Find trusted local service providers near you in Ghana. Browse services, connect on WhatsApp, and request the help you need.">
+  <title>GhanaHelp — Find Trusted Help. Anywhere in Ghana.</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="GhanaHelp home">
+        <span class="brand-mark" aria-hidden="true">GH</span>
+        <span>Ghana<span class="brand-light">Help</span><small>LOCAL HELP, MADE SIMPLE</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#workers">Find a worker</a>
+        <button class="button button-small button-outline" type="button" data-open-register>Join as a worker</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A better way to find local help</div>
+          <h1>Find trusted help <span>near you.</span></h1>
+          <p class="hero-lede">From a quick repair to a fresh new look, connect with local service providers across Ghana.</p>
+          <form class="search-panel" id="search-form">
+            <label class="search-field">
+              <span class="field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+              </span>
+              <span class="sr-only">What service do you need?</span>
+              <input id="service-search" type="search" placeholder="What service do you need?" autocomplete="off">
+            </label>
+            <label class="search-field location-field">
+              <span class="field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M19 10.1c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"></path><circle cx="12" cy="10" r="2.2"></circle></svg>
+              </span>
+              <span class="sr-only">Choose a region</span>
+              <select id="region-search">
+                <option value="">All Ghana</option>
+              </select>
+            </label>
+            <button class="button button-gold search-button" type="submit">Find a Worker <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="search-hint"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.5 15 4v4.2c0 3.8-2.6 6.7-6 8.3-3.4-1.6-6-4.5-6-8.3V4l6-2.5Z"></path><path d="m6.3 8.8 1.8 1.8 3.7-4"></path></svg> No sign-up needed to browse. Contact workers directly.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-glow"></div>
+          <div class="art-circle art-circle-one"></div>
+          <div class="art-circle art-circle-two"></div>
+          <div class="art-card art-card-main">
+            <div class="art-card-top"><span class="art-avatar">GH</span><span class="art-online"></span></div>
+            <div class="art-lines"><i></i><i></i><i></i></div>
+            <div class="art-card-bottom"><span>Local expertise</span><span class="art-stars">★★★★★</span></div>
+          </div>
+          <div class="art-pin"><span>⌖</span></div>
+          <div class="art-floating art-location"><span class="floating-icon">⌖</span><span><b>Right in your area</b><small>Search by region</small></span></div>
+          <div class="art-floating art-message"><span class="message-icon">✓</span><span><b>Connect directly</b><small>Chat on WhatsApp</small></span></div>
+          <div class="art-sun"></div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span class="hero-bottom-label">MADE FOR GHANA</span>
+        <div class="region-preview"><span>Greater Accra</span><span>Ashanti</span><span>Western</span><span>And all 16 regions</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="GhanaHelp principles">
+      <div class="container trust-inner">
+        <div><span class="trust-icon">✳</span><span><b>Real local connections</b><small>Contact providers directly</small></span></div>
+        <div><span class="trust-icon trust-icon-outline">✓</span><span><b>Clear verification labels</b><small>Know what is verified</small></span></div>
+        <div><span class="trust-icon trust-icon-chat">↗</span><span><b>No payment collection</b><small>Arrange details with your provider</small></span></div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow eyebrow-dark">SERVICES FOR EVERYDAY LIFE</span><h2>What can we help with?</h2></div>
+          <a class="text-link" href="#workers">Browse all services <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section workers-section" id="workers">
+      <div class="container">
+        <div class="section-heading worker-heading">
+          <div><span class="eyebrow eyebrow-dark">LOCAL PEOPLE, LOCAL SKILLS</span><h2>Find a worker near you</h2><p class="section-intro">Search the directory, then speak directly with a provider to agree on the details.</p></div>
+          <button class="button button-outline" type="button" data-open-register>Offer your services <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="directory-tools">
+          <label class="directory-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <span class="sr-only">Filter workers by name or service</span>
+            <input id="directory-search" type="search" placeholder="Search a service or worker">
+          </label>
+          <label class="select-wrap"><span class="sr-only">Filter by service</span><select id="service-filter"><option value="">All services</option></select></label>
+          <label class="select-wrap"><span class="sr-only">Filter by region</span><select id="region-filter"><option value="">All regions</option></select></label>
+          <label class="town-search"><span class="sr-only">Filter by town</span><input id="town-filter" type="search" placeholder="Town or area"></label>
+        </div>
+        <p class="verification-note"><span class="status-dot"></span> A “Verified” label is only shown after a provider has been checked. New profiles are unverified.</p>
+        <div class="worker-grid" id="worker-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how-it-works">
+      <div class="container how-layout">
+        <div class="how-intro"><span class="eyebrow eyebrow-dark">SIMPLE FROM START TO FINISH</span><h2>Help is closer than you think.</h2><p>Find a service provider and arrange the work directly. No complicated steps, no payment details.</p><a href="#workers" class="text-link">Start exploring <span aria-hidden="true">→</span></a></div>
+        <div class="steps">
+          <article class="step"><span class="step-number">01</span><div class="step-icon">⌕</div><div><h3>Search nearby</h3><p>Choose a service and region to see available profiles.</p></div></article>
+          <article class="step"><span class="step-number">02</span><div class="step-icon">♧</div><div><h3>Compare profiles</h3><p>Read experience details and check the verification status.</p></div></article>
+          <article class="step"><span class="step-number">03</span><div class="step-icon">↗</div><div><h3>Make contact</h3><p>Chat on WhatsApp to discuss the job, timing, and price.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-banner">
+      <div class="container join-inner"><div><span class="eyebrow">FOR SKILLED PROFESSIONALS</span><h2>Good at what you do?</h2><p>Create a profile and help people in your community find your services.</p></div><button class="button button-gold" type="button" data-open-register>Join GhanaHelp <span aria-hidden="true">→</span></button></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="#"><span class="brand-mark">GH</span><span>Ghana<span class="brand-light">Help</span><small>LOCAL HELP, MADE SIMPLE</small></span></a><p>Making it easier to find local skills and services across Ghana.</p></div>
+      <div class="footer-links"><div><b>Explore</b><a href="#services">Services</a><a href="#workers">Find a worker</a><a href="#how-it-works">How it works</a></div><div><b>Join us</b><button type="button" class="footer-button" data-open-register>Register as a worker</button><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> GhanaHelp. Built for Ghana.</span><span>GhanaHelp does not process payments or independently verify providers.</span></div>
+  </footer>
+
+  <dialog class="modal" id="register-dialog" aria-labelledby="register-title">
+    <div class="modal-panel">
+      <div class="modal-heading"><div><span class="eyebrow eyebrow-dark">JOIN THE DIRECTORY</span><h2 id="register-title">Create your worker profile</h2><p>All new profiles are marked unverified. Your information stays in this browser in this preview.</p></div><button class="icon-button" type="button" data-close-dialog aria-label="Close registration form">×</button></div>
+      <form id="register-form" class="form-grid">
+        <label class="form-field"><span>Full name <b>*</b></span><input name="name" required maxlength="70" autocomplete="name" placeholder="e.g. Ama Mensah"></label>
+        <label class="form-field"><span>Phone number <b>*</b></span><input name="phone" required type="tel" maxlength="24" autocomplete="tel" placeholder="e.g. 024 123 4567"></label>
+        <label class="form-field"><span>WhatsApp number <b>*</b></span><input name="whatsapp" required type="tel" maxlength="24" placeholder="e.g. 024 123 4567"></label>
+        <label class="form-field"><span>Service <b>*</b></span><select name="service" id="register-service" required><option value="">Choose a service</option></select></label>
+        <label class="form-field"><span>Region <b>*</b></span><select name="region" id="register-region" required><option value="">Choose a region</option></select></label>
+        <label class="form-field"><span>Town or area <b>*</b></span><input name="town" required maxlength="60" placeholder="e.g. Madina"></label>
+        <label class="form-field form-full"><span>Experience and services <b>*</b></span><textarea name="description" required maxlength="500" rows="4" placeholder="Tell customers about your skills and experience (up to 500 characters)"></textarea></label>
+        <label class="form-field"><span>Service charge (GHS) <b>*</b></span><input name="charge" required type="number" min="0" max="1000000" step="0.01" placeholder="Starting price"></label>
+        <label class="form-field"><span>Profile photograph <b>*</b></span><input name="photo" required type="file" accept="image/*"><small>Image stays in this browser; max file size 5 MB.</small></label>
+        <label class="form-check form-full"><input name="consent" type="checkbox" required><span>I agree to the <a href="privacy.html" target="_blank" rel="noopener">Privacy notice</a> and <a href="terms.html" target="_blank" rel="noopener">Terms</a>. I understand this preview saves my profile only on this device.</span></label>
+        <div class="form-full form-message" id="register-message" role="status"></div>
+        <div class="form-actions form-full"><button class="button button-gold" type="submit">Save my profile</button><span>Never share payment details here.</span></div>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="modal profile-modal" id="profile-dialog" aria-labelledby="profile-title">
+    <div class="modal-panel">
+      <div class="modal-heading"><div><span class="eyebrow eyebrow-dark">WORKER PROFILE</span><h2 id="profile-title">Worker details</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Close worker profile">×</button></div>
+      <div id="profile-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>

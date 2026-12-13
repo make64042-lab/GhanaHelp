@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b4e">
+  <meta name="description" content="GhanaHelp privacy notice and information about how this static preview handles profile data.">
+  <title>Privacy — GhanaHelp</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="legal-page">
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark">GH</span><span>Ghana<span class="brand-light">Help</span><small>LOCAL HELP, MADE SIMPLE</small></span></a><nav class="primary-nav" aria-label="Main navigation"><a href="index.html#services">Services</a><a href="index.html#workers">Find a worker</a><a href="terms.html">Terms</a></nav></div></header>
+  <main class="container legal-main">
+    <span class="eyebrow eyebrow-dark">YOUR INFORMATION</span>
+    <h1>Privacy notice</h1>
+    <p class="legal-updated">GhanaHelp static preview · Updated December 2026</p>
+    <div class="legal-copy">
+      <div class="legal-notice"><b>Important:</b> This version of GhanaHelp is a static website preview. It has no server or shared directory. Worker profiles and reviews you create are stored in your browser on this device only. They are not sent to GhanaHelp or shown to other visitors.</div>
+      <h2>Information you enter</h2>
+      <p>If you create a worker profile or review, the details you enter — including name, phone and WhatsApp numbers, location, service, experience, charge, photograph, and review text — are saved in your browser's local storage. Profile photographs are resized in your browser before they are saved. The website does not send this information to a server.</p>
+      <h2>Contacting providers</h2>
+      <p>If you choose to contact a provider, GhanaHelp opens WhatsApp with a pre-filled message. WhatsApp is a separate service with its own privacy policy. The message is not sent until you choose to send it in WhatsApp.</p>
+      <h2>Payments and verification</h2>
+      <p>GhanaHelp does not collect payment details or process payments. This preview does not verify the identity, qualifications, reviews, or work history of any person. New profiles are labelled “Unverified”. A label should not be treated as a guarantee or safety check.</p>
+      <h2>Storage and deletion</h2>
+      <p>Local browser storage can be cleared using your browser's settings. You can also remove GhanaHelp preview data from this browser using the button below. Clearing the data removes local worker profiles and reviews and cannot be undone.</p>
+      <button class="button button-outline data-reset" type="button" id="clear-data">Clear this browser's GhanaHelp data</button>
+      <p id="clear-result" role="status"></p>
+      <h2>Future service</h2>
+      <p>A production service that shares profiles between users will require a secure backend and an updated privacy notice explaining how information is collected, used, retained, and protected. Do not enter sensitive personal or financial information in this preview.</p>
+      <h2>Contact</h2>
+      <p>This preview does not have a customer support inbox. For now, do not use it to submit urgent requests or sensitive information.</p>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 GhanaHelp. Built for Ghana.</span><a href="terms.html">Terms of use</a></div></footer>
+  <script>
+    document.querySelector("#clear-data").addEventListener("click", () => {
+      if (!window.confirm("Remove all GhanaHelp worker profiles and reviews stored in this browser? This cannot be undone.")) return;
+      localStorage.removeItem("ghanahelp.workers.v1");
+      localStorage.removeItem("ghanahelp.reviews.v1");
+      document.querySelector("#clear-result").textContent = "GhanaHelp data has been cleared from this browser.";
+    });
+  </script>
+</body>
+</html>
